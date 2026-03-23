@@ -1,16 +1,17 @@
-# Fawx Tts Skill
+# Tts Skill
 
 WASM skill plugin for [Fawx](https://github.com/fawxai/fawx).
-
-## Build
-
-```bash
-cargo build --release --target wasm32-unknown-unknown
-```
 
 ## Install
 
 ```bash
+fawx skill install fawxai/tts
+```
+
+## Build from Source
+
+```bash
+cargo build --release --target wasm32-unknown-unknown
 fawx skill install ./target/wasm32-unknown-unknown/release/tts_skill.wasm
 ```
 
